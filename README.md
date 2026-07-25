@@ -1,4 +1,4 @@
-# TechNexa '26 Website
+# TechNexa '26 
 
 TechNexa '26 is a hackathon event website created for a college innovation event.  
 This project was developed to showcase event details, rules, registration information, branding, and participant experience.
