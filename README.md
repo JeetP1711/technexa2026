@@ -28,7 +28,6 @@ This website was created as a part of organizing and presenting the TechNexa '26
 Jeet Patel
 
 ## Getting Started
-
 Install dependencies:
 
 ```bash
